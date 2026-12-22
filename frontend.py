@@ -2,7 +2,7 @@
 Crop Recommendation System — Frontend (Streamlit)
 =================================================
 Connects to the Flask backend (backend.py) and shows the UI.
-
+from backend import train_model, recommend_crop
 Run BOTH:
     Terminal 1:  python backend.py          (needs to be running first)
     Terminal 2:  streamlit run frontend.py
